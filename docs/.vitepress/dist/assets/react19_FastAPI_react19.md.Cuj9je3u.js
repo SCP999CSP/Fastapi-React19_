@@ -1,0 +1,1 @@
+import{_ as t,c as e,o as a}from"./chunks/framework.BKhkn9_V.js";const m=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"react19+FastAPI/react19.md","filePath":"react19+FastAPI/react19.md"}'),r={name:"react19+FastAPI/react19.md"};function c(s,o,n,p,_,d){return a(),e("div")}const f=t(r,[["render",c]]);export{m as __pageData,f as default};
